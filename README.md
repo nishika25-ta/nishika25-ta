@@ -1,25 +1,55 @@
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/hero-light.svg" /><img alt="Valentine Agam. Software engineer in Miri, Borneo: hospital platforms, low-latency systems and explainable ML. Hospital Miri, Scribear, open to SWE and AI/ML roles." src="assets/hero-dark.svg" width="100%" /></picture>
+```ts
+// valentine.ts
 
-<p align="center"><a href="https://www.valeport.space"><b>Portfolio</b></a>&nbsp;&nbsp;·&nbsp;&nbsp;<a href="https://www.linkedin.com/in/valentine-a-a278a7254">LinkedIn</a>&nbsp;&nbsp;·&nbsp;&nbsp;<a href="mailto:valentineagam6@gmail.com">Email</a>&nbsp;&nbsp;·&nbsp;&nbsp;<a href="https://www.valeport.space/Valentine_Resume_2026_Data.pdf">Résumé</a></p>
+export const valentine = {
+  name:     "Valentine Agam",
+  role:     "Software Engineer",
+  based:    "Miri, Borneo",
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/numbers-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/numbers-light.svg" /><img alt="By the numbers: 141 fps second-monitor streaming (CoNET); 412 features explained per verdict (XAI-PE); 92% aerial detection accuracy; 61% less context per message (Dunderlala)." src="assets/numbers-dark.svg" width="100%" /></picture>
+  now: {
+    hospitalMiri: "digital systems for hospital operations",
+    scribear:     "co-founder, full-stack development",
+  },
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/title-work-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/title-work-light.svg" /><img alt="Selected work: things I've built" src="assets/title-work-dark.svg" width="100%" /></picture>
+  focus:  ["hospital platforms", "low-latency systems", "explainable ML"],
+  openTo: ["software engineering", "AI/ML"],
+} as const;
+```
 
-<p align="center"><a href="https://github.com/nishika25-ta/CoNET"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-conet-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/card-conet-light.svg" /><img alt="CoNET: an Android tablet as a second Windows monitor over USB or Wi-Fi, 141 fps at 2880×1800. Rust, Kotlin, Media Foundation." src="assets/card-conet-dark.svg" width="50%" /></picture></a><a href="https://github.com/nishika25-ta/XAI"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-xai-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/card-xai-light.svg" /><img alt="XAI-PE Analyzer: flags malware in Windows executables and explains each verdict across 412 features with SHAP." src="assets/card-xai-dark.svg" width="50%" /></picture></a><a href="https://github.com/nishika25-ta/all_in_one"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-oneinall-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/card-oneinall-light.svg" /><img alt="One-in-All: Claude Code, Codex and Hermes side by side in one desktop app. Electron, Node.js, xterm.js." src="assets/card-oneinall-dark.svg" width="50%" /></picture></a><a href="https://github.com/nishika25-ta/DunderLala"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-dunderlala-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/card-dunderlala-light.svg" /><img alt="The Dunderlala: a 3D office where a team of Claude Code agents works on your project, with 61% less context per message. Node.js, Three.js." src="assets/card-dunderlala-dark.svg" width="50%" /></picture></a><a href="https://github.com/nishika25-ta/Darklace-AI"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-darklace-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/card-darklace-light.svg" /><img alt="Darklace: hears the question in a meeting and answers in two sentences. Python, Electron, WebSockets." src="assets/card-darklace-dark.svg" width="50%" /></picture></a><a href="https://www.valeport.space"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-palm-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/card-palm-light.svg" /><img alt="Oil Palm Detection: finds anomalies in aerial imagery of oil-palm estates at 92% accuracy. YOLO, TensorFlow, OpenCV." src="assets/card-palm-dark.svg" width="50%" /></picture></a></p>
+### `work.map(build)`
 
-<p align="center"><sub>Client work includes Pelita Clinic, Miri City Medical Centre and Amazing Penan Store. More on <a href="https://www.valeport.space">valeport.space</a>.</sub></p>
+| Project | What it does | Measured | Stack |
+| :-- | :-- | :-- | :-- |
+| [**CoNET**](https://github.com/nishika25-ta/CoNET) | An Android tablet as a second Windows monitor, over USB or Wi-Fi | `141 fps` at 2880×1800 | Rust, Kotlin |
+| [**XAI-PE Analyzer**](https://github.com/nishika25-ta/XAI) | Flags malware in Windows executables and explains each verdict | `412` features, SHAP | Python, XGBoost |
+| [**One-in-All**](https://github.com/nishika25-ta/all_in_one) | Claude Code, Codex and Hermes side by side in one desktop app | `3` agents, one window | Electron, Node.js |
+| [**The Dunderlala**](https://github.com/nishika25-ta/DunderLala) | A 3D office where a team of Claude Code agents works on your project | `61%` less context | Node.js, Three.js |
+| [**Darklace**](https://github.com/nishika25-ta/Darklace-AI) | Hears the question in a meeting and answers in two sentences | streamed, Llama 3.3 | Python, Electron |
+| [**Oil palm detection**](https://www.valeport.space) | Finds anomalies in aerial imagery of oil-palm estates | `92%` accuracy | YOLO, TensorFlow |
 
-<br />
+### `git log`
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/credits-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/credits-light.svg" /><img alt="Where I've worked. Hospital Miri, Corporate Communications & Information Officer, 2026 to now. Scribear, co-founder and full-stack developer, 2026 to now. Zenara Jaya, data and backend engineer, 2025 to 2026. Sarawak Oil Palms, GIS data analyst intern, 2024." src="assets/credits-dark.svg" width="100%" /></picture>
+```console
+$ git log --author="Valentine Agam" --format="%ad  %s"
+2026-06  Hospital Miri       Corporate Communications & Information Officer
+2026-03  Scribear            Co-founder & full-stack developer
+2025-12  Zenara Jaya         Data & backend engineer
+2024-07  Sarawak Oil Palms   GIS data analyst intern
+```
 
-<br />
+### `stack.yml`
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/toolkit-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/toolkit-light.svg" /><img alt="What I build with: Python, TypeScript, JavaScript, Rust, Kotlin, SQL; FastAPI, Flask, Node.js, PostgreSQL; Next.js, React, Three.js, Electron, Flutter; TensorFlow, YOLO, OpenCV, XGBoost, SHAP; Docker, Kubernetes, CI/CD. Honours: CompTIA Security+, Machine Learning Specialization, AWS Cloud Technical Essentials, IBM Ethical Hacking, B.Sc. Cognitive Science." src="assets/toolkit-dark.svg" width="100%" /></picture>
+```yaml
+languages: [Python, TypeScript, JavaScript, Rust, Kotlin, SQL]
+backend:   [FastAPI, Flask, Node.js, PostgreSQL, Supabase, WebSockets]
+frontend:  [Next.js, React, Tailwind CSS, Three.js, Electron, Flutter]
+ml:        [TensorFlow, YOLO, OpenCV, XGBoost, LightGBM, SHAP]
+infra:     [Docker, Kubernetes, CI/CD, DigitalOcean, Vercel, Linux]
 
-<br />
+certified: [CompTIA Security+, Stanford ML Specialization, AWS Cloud Technical Essentials]
+degree:    B.Sc. Cognitive Science, UNIMAS
+```
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/fin-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/fin-light.svg" /><img alt="Let's build something that lasts. Open to software engineering and AI/ML roles, based in Miri, Borneo." src="assets/fin-dark.svg" width="100%" /></picture>
+### `contact()`
 
-<p align="center"><a href="https://www.valeport.space"><b>Portfolio</b></a>&nbsp;&nbsp;·&nbsp;&nbsp;<a href="https://www.linkedin.com/in/valentine-a-a278a7254">LinkedIn</a>&nbsp;&nbsp;·&nbsp;&nbsp;<a href="mailto:valentineagam6@gmail.com">Email</a>&nbsp;&nbsp;·&nbsp;&nbsp;<a href="https://www.valeport.space/Valentine_Resume_2026_Data.pdf">Résumé</a></p>
+[Portfolio](https://www.valeport.space) · [LinkedIn](https://www.linkedin.com/in/valentine-a-a278a7254) · [Email](mailto:valentineagam6@gmail.com) · [Résumé](https://www.valeport.space/Valentine_Resume_2026_Data.pdf)
