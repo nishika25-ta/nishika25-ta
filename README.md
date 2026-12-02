@@ -106,38 +106,20 @@ gitGraph
 
 <br />
 
-## Stack &amp; Changelog
+## Stack &amp; Release Log
 
 <img src="./assets/architecture-strip.svg" alt="Engineering Stack Architecture" width="100%" />
 
+<img src="./assets/changelog.svg" alt="2026 Release Log — 4 Shipped, 1 Retired" width="100%" />
+
 <br />
 
-```diff
-@@ shipped in 2026 @@
-+ CoNET 1.0.1          tablet as a second monitor · 141 fps at 2880×1800 · 2 h soak test
-+ XAI-PE redesign      malware verdicts explained across 412 SHAP features
-+ The Dunderlala       3D agent office · 69k → 27k tokens per short message in lean mode
-+ Darklace 1.1         real-time meeting assistant with a redesigned chat interface
-@@ retired @@
-- paper onboarding     replaced at Hospital Miri with Next.js, PostgreSQL, and Kubernetes
-```
+## Education &amp; Credentials
 
-<details>
-<summary>Certifications &amp; Education</summary>
-<br />
-
-| Credential | Issuer |
-| :--- | :--- |
-| **CompTIA Security+** | CompTIA · 2026 |
-| **Machine Learning Specialization** | Stanford Online &amp; DeepLearning.AI |
-| **AWS Cloud Technical Essentials** | Amazon Web Services |
-| **Ethical Hacking with Open Source Tools** | IBM |
-| **B.Sc. Cognitive Science** (Minor in Computer Science) | UNIMAS · 2025 · Mobile Application Development Award |
-
-</details>
+<img src="./assets/credentials.svg" alt="Education and Certifications" width="100%" />
 
 <br />
 
 <a href="mailto:valentineagam6@gmail.com">
-  <img src="./assets/footer.svg" alt="Measure it · Ship it · Keep it running — valentineagam6@gmail.com" width="100%" />
+  <img src="./assets/footer.svg" alt="Let's build something that lasts — valentineagam6@gmail.com" width="100%" />
 </a>

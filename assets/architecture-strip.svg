@@ -1,54 +1,66 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 156" width="1200" height="156" role="img" aria-label="Engineering Stack Architecture">
-  <rect width="1200" height="156" rx="14" fill="#0d1117" stroke="#21262d" stroke-width="1.5" />
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 184" width="840" height="184" role="img" aria-label="Engineering Stack Architecture">
+  <defs>
+    <linearGradient id="archBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0d1117" />
+      <stop offset="100%" stop-color="#11161f" />
+    </linearGradient>
+  </defs>
+
+  <rect width="840" height="184" rx="14" fill="url(#archBg)" stroke="#21262d" stroke-width="1.2" />
 
   <!-- Column Dividers -->
-  <line x1="240" y1="20" x2="240" y2="136" stroke="#21262d" stroke-width="1" />
-  <line x1="480" y1="20" x2="480" y2="136" stroke="#21262d" stroke-width="1" />
-  <line x1="720" y1="20" x2="720" y2="136" stroke="#21262d" stroke-width="1" />
-  <line x1="960" y1="20" x2="960" y2="136" stroke="#21262d" stroke-width="1" />
+  <line x1="168" y1="18" x2="168" y2="166" stroke="#21262d" stroke-width="1" />
+  <line x1="336" y1="18" x2="336" y2="166" stroke="#21262d" stroke-width="1" />
+  <line x1="504" y1="18" x2="504" y2="166" stroke="#21262d" stroke-width="1" />
+  <line x1="672" y1="18" x2="672" y2="166" stroke="#21262d" stroke-width="1" />
 
-  <!-- 01 -->
-  <g transform="translate(24, 24)">
-    <rect x="0" y="0" width="28" height="2.5" rx="1.25" fill="#39d353" />
-    <text x="0" y="22" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="700" fill="#39d353">01 / SYSTEMS</text>
-    <text x="0" y="50" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13.5" font-weight="600" fill="#f0f6fc">Rust · Kotlin</text>
-    <text x="0" y="74" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13" fill="#8b949e">Media Foundation</text>
-    <text x="0" y="96" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13" fill="#8b949e">Electron · WebSockets</text>
+  <!-- 01 SYSTEMS -->
+  <g transform="translate(18, 20)">
+    <rect x="0" y="0" width="32" height="3" rx="1.5" fill="#39d353" />
+    <text x="0" y="24" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="700" letter-spacing="0.6" fill="#39d353">01 · SYSTEMS</text>
+    <text x="0" y="54" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="14" font-weight="700" fill="#f0f6fc">Rust &amp; Kotlin</text>
+    <text x="0" y="80" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12.5" fill="#8b949e">Media Foundation</text>
+    <text x="0" y="102" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12.5" fill="#8b949e">Electron · xterm.js</text>
+    <text x="0" y="124" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12.5" fill="#8b949e">WebSockets</text>
   </g>
 
-  <!-- 02 -->
-  <g transform="translate(264, 24)">
-    <rect x="0" y="0" width="28" height="2.5" rx="1.25" fill="#58a6ff" />
-    <text x="0" y="22" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="700" fill="#58a6ff">02 / FRONTEND</text>
-    <text x="0" y="50" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13.5" font-weight="600" fill="#f0f6fc">TypeScript · Next.js</text>
-    <text x="0" y="74" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13" fill="#8b949e">React · Tailwind CSS</text>
-    <text x="0" y="96" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13" fill="#8b949e">Three.js · Flutter</text>
+  <!-- 02 FRONTEND -->
+  <g transform="translate(186, 20)">
+    <rect x="0" y="0" width="32" height="3" rx="1.5" fill="#58a6ff" />
+    <text x="0" y="24" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="700" letter-spacing="0.6" fill="#58a6ff">02 · FRONTEND</text>
+    <text x="0" y="54" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="14" font-weight="700" fill="#f0f6fc">TypeScript</text>
+    <text x="0" y="80" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12.5" fill="#8b949e">Next.js · React</text>
+    <text x="0" y="102" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12.5" fill="#8b949e">Tailwind CSS</text>
+    <text x="0" y="124" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12.5" fill="#8b949e">Three.js · Flutter</text>
   </g>
 
-  <!-- 03 -->
-  <g transform="translate(504, 24)">
-    <rect x="0" y="0" width="28" height="2.5" rx="1.25" fill="#2dd4bf" />
-    <text x="0" y="22" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="700" fill="#2dd4bf">03 / BACKEND</text>
-    <text x="0" y="50" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13.5" font-weight="600" fill="#f0f6fc">Python · Node.js</text>
-    <text x="0" y="74" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13" fill="#8b949e">FastAPI · Flask</text>
-    <text x="0" y="96" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13" fill="#8b949e">PostgreSQL · Supabase</text>
+  <!-- 03 BACKEND -->
+  <g transform="translate(354, 20)">
+    <rect x="0" y="0" width="32" height="3" rx="1.5" fill="#2dd4bf" />
+    <text x="0" y="24" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="700" letter-spacing="0.6" fill="#2dd4bf">03 · BACKEND</text>
+    <text x="0" y="54" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="14" font-weight="700" fill="#f0f6fc">Python &amp; Node</text>
+    <text x="0" y="80" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12.5" fill="#8b949e">FastAPI · Flask</text>
+    <text x="0" y="102" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12.5" fill="#8b949e">PostgreSQL · SQL</text>
+    <text x="0" y="124" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12.5" fill="#8b949e">Supabase</text>
   </g>
 
-  <!-- 04 -->
-  <g transform="translate(744, 24)">
-    <rect x="0" y="0" width="28" height="2.5" rx="1.25" fill="#f0883e" />
-    <text x="0" y="22" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="700" fill="#f0883e">04 / AI &amp; VISION</text>
-    <text x="0" y="50" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13.5" font-weight="600" fill="#f0f6fc">XGBoost · SHAP</text>
-    <text x="0" y="74" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13" fill="#8b949e">YOLO · OpenCV · QGIS</text>
-    <text x="0" y="96" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13" fill="#8b949e">TensorFlow · LightGBM</text>
+  <!-- 04 AI & VISION -->
+  <g transform="translate(522, 20)">
+    <rect x="0" y="0" width="32" height="3" rx="1.5" fill="#f0883e" />
+    <text x="0" y="24" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="700" letter-spacing="0.6" fill="#f0883e">04 · AI &amp; ML</text>
+    <text x="0" y="54" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="14" font-weight="700" fill="#f0f6fc">XGBoost · SHAP</text>
+    <text x="0" y="80" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12.5" fill="#8b949e">YOLO · OpenCV</text>
+    <text x="0" y="102" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12.5" fill="#8b949e">TensorFlow</text>
+    <text x="0" y="124" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12.5" fill="#8b949e">LightGBM · QGIS</text>
   </g>
 
-  <!-- 05 -->
-  <g transform="translate(984, 24)">
-    <rect x="0" y="0" width="28" height="2.5" rx="1.25" fill="#a371f7" />
-    <text x="0" y="22" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="700" fill="#a371f7">05 / INFRA &amp; SEC</text>
-    <text x="0" y="50" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13.5" font-weight="600" fill="#f0f6fc">Docker · Kubernetes</text>
-    <text x="0" y="74" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13" fill="#8b949e">DigitalOcean · Vercel</text>
-    <text x="0" y="96" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13" fill="#8b949e">Linux · CI/CD · Security+</text>
+  <!-- 05 INFRA & SEC -->
+  <g transform="translate(690, 20)">
+    <rect x="0" y="0" width="32" height="3" rx="1.5" fill="#a371f7" />
+    <text x="0" y="24" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="700" letter-spacing="0.6" fill="#a371f7">05 · INFRA</text>
+    <text x="0" y="54" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="14" font-weight="700" fill="#f0f6fc">Docker &amp; K8s</text>
+    <text x="0" y="80" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12.5" fill="#8b949e">DigitalOcean</text>
+    <text x="0" y="102" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12.5" fill="#8b949e">Vercel · CI/CD</text>
+    <text x="0" y="124" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12.5" fill="#8b949e">Linux · Security+</text>
   </g>
 </svg>
