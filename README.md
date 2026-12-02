@@ -6,31 +6,26 @@
 
 **Hospital platforms &nbsp;·&nbsp; low-latency systems &nbsp;·&nbsp; explainable ML**
 
-I build software people rely on every day, and I measure it.<br />
-Digital systems at **Hospital Miri** &nbsp;·&nbsp; co-founder of **Scribear** &nbsp;·&nbsp; open to SWE and AI/ML roles
-
 [**Portfolio**](https://www.valeport.space) &nbsp;&nbsp;|&nbsp;&nbsp; [LinkedIn](https://www.linkedin.com/in/valentine-a-a278a7254) &nbsp;&nbsp;|&nbsp;&nbsp; [Email](mailto:valentineagam6@gmail.com) &nbsp;&nbsp;|&nbsp;&nbsp; [Résumé](https://www.valeport.space/Valentine_Resume_2026_Data.pdf)
 
 </div>
 
-<br />
+> [!TIP]
+> **Open to software engineering and AI/ML roles.** I like problems where the software has to keep working after launch, and where I can prove it with numbers.
 
-```ts
-const valentine = {
-  now:    ["Hospital Miri — digital systems", "Scribear — co-founder"],
-  focus:  ["hospital platforms", "low-latency systems", "explainable ML"],
-  ships:  "measured, documented, and still running after launch",
-} as const;
+```console
+$ whoami
+Valentine Agam, software engineer in Miri, Borneo
+
+$ cat ~/now
+Hospital Miri   digital systems for hospital operations, staff and patients
+Scribear        co-founder, client products from database design to deployment
+
+$ cat ~/principles
+measure it  ·  ship it  ·  keep it running
 ```
 
-<br />
-
-<div align="center">
-
-<sub>01</sub>
-### Selected work
-
-</div>
+## `ls ~/projects`
 
 <table>
 <tr>
@@ -113,76 +108,73 @@ Finds anomalies in aerial imagery of oil-palm estates and turns detections into 
 </tr>
 </table>
 
-<div align="center"><sub>Client work includes Pelita Clinic, Miri City Medical Centre and Amazing Penan Store.</sub></div>
+<sub>&nbsp;Client work includes Pelita Clinic, Miri City Medical Centre and Amazing Penan Store.</sub>
 
-<br />
+## `git diff --stat 2026`
 
-<div align="center">
+```diff
+@@ shipped @@
++ CoNET 1.0.1          tablet as a second monitor, 141 fps at 2880×1800, 2 h soak test
++ XAI-PE redesign      malware verdicts explained across 412 features
++ The Dunderlala       agent office, 69k → 27k tokens per short message
++ Darklace 1.1         meeting assistant with a new chat interface
+@@ retired @@
+- paper onboarding     replaced at Hospital Miri with Next.js, PostgreSQL and Kubernetes
+```
 
-<sub>02</sub>
-### Experience
+## `git log --graph career`
 
-</div>
+```mermaid
+%%{init: {'gitGraph': {'mainBranchName': 'valentine'}}}%%
+gitGraph
+  commit id: "UNIMAS"
+  branch sarawak-oil-palms
+  commit id: "aerial detection, 92%"
+  checkout valentine
+  merge sarawak-oil-palms id: "GIS intern" tag: "2024"
+  commit id: "B.Sc. graduate" tag: "2025"
+  branch zenara-jaya
+  commit id: "AI applicant tracking"
+  commit id: "resume parser + OCR"
+  checkout valentine
+  merge zenara-jaya id: "backend engineer" tag: "2026"
+  branch scribear
+  commit id: "co-founded Scribear"
+  checkout valentine
+  branch hospital-miri
+  commit id: "staff onboarding"
+  commit id: "wayfinding + tracking"
+  checkout scribear
+  commit id: "client platforms"
+  checkout valentine
+  commit id: "open to SWE & AI/ML" type: HIGHLIGHT
+```
 
-<table>
-<tr>
-<td width="22%" valign="top"><sub><b>JUN 2026 — NOW</b></sub></td>
-<td valign="top">
+## `cat stack.lock`
 
-**Corporate Communications & Information Officer** &nbsp;·&nbsp; Hospital Miri<br />
-Replaced paper onboarding with a Next.js, PostgreSQL and Kubernetes workflow; built wheelchair tracking, hospital-wide wayfinding and the official website.
-
-</td>
-</tr>
-<tr>
-<td valign="top"><sub><b>MAR 2026 — NOW</b></sub></td>
-<td valign="top">
-
-**Co-Founder & Full-Stack Developer** &nbsp;·&nbsp; Scribear<br />
-Client applications from requirements and database design to APIs, deployment and support.
-
-</td>
-</tr>
-<tr>
-<td valign="top"><sub><b>DEC 2025 — MAR 2026</b></sub></td>
-<td valign="top">
-
-**Data & Backend Engineer** &nbsp;·&nbsp; Zenara Jaya<br />
-An AI-assisted applicant tracking system and a resume-parsing microservice with OCR, RBAC and audit trails.
-
-</td>
-</tr>
-<tr>
-<td valign="top"><sub><b>JUL — OCT 2024</b></sub></td>
-<td valign="top">
-
-**GIS Data Analyst Intern** &nbsp;·&nbsp; Sarawak Oil Palms<br />
-A YOLO and TensorFlow aerial pipeline at 92% detection accuracy, with automated reporting.
-
-</td>
-</tr>
-</table>
-
-<br />
-
-<div align="center">
-
-<sub>03</sub>
-### Toolkit
-
-<kbd>Python</kbd> <kbd>TypeScript</kbd> <kbd>JavaScript</kbd> <kbd>Rust</kbd> <kbd>Kotlin</kbd> <kbd>SQL</kbd><br />
-<kbd>FastAPI</kbd> <kbd>Flask</kbd> <kbd>Node.js</kbd> <kbd>PostgreSQL</kbd> <kbd>Supabase</kbd> <kbd>WebSockets</kbd><br />
-<kbd>Next.js</kbd> <kbd>React</kbd> <kbd>Tailwind CSS</kbd> <kbd>Three.js</kbd> <kbd>Electron</kbd> <kbd>Flutter</kbd><br />
-<kbd>TensorFlow</kbd> <kbd>YOLO</kbd> <kbd>OpenCV</kbd> <kbd>XGBoost</kbd> <kbd>LightGBM</kbd> <kbd>SHAP</kbd><br />
+<kbd>Python</kbd> <kbd>TypeScript</kbd> <kbd>JavaScript</kbd> <kbd>Rust</kbd> <kbd>Kotlin</kbd> <kbd>SQL</kbd> &nbsp;
+<kbd>FastAPI</kbd> <kbd>Flask</kbd> <kbd>Node.js</kbd> <kbd>PostgreSQL</kbd> <kbd>Supabase</kbd> <kbd>WebSockets</kbd> &nbsp;
+<kbd>Next.js</kbd> <kbd>React</kbd> <kbd>Tailwind CSS</kbd> <kbd>Three.js</kbd> <kbd>Electron</kbd> <kbd>Flutter</kbd> &nbsp;
+<kbd>TensorFlow</kbd> <kbd>YOLO</kbd> <kbd>OpenCV</kbd> <kbd>XGBoost</kbd> <kbd>LightGBM</kbd> <kbd>SHAP</kbd> &nbsp;
 <kbd>Docker</kbd> <kbd>Kubernetes</kbd> <kbd>CI/CD</kbd> <kbd>DigitalOcean</kbd> <kbd>Vercel</kbd> <kbd>Linux</kbd>
 
-<sub>CompTIA Security+ &nbsp;·&nbsp; Stanford Machine Learning Specialization &nbsp;·&nbsp; AWS Cloud Technical Essentials &nbsp;·&nbsp; B.Sc. Cognitive Science, UNIMAS</sub>
+<details>
+<summary><b>Certifications and education</b></summary>
+<br />
+
+| | |
+| :-- | :-- |
+| **CompTIA Security+** | CompTIA, 2026 |
+| **Machine Learning Specialization** | Stanford Online and DeepLearning.AI |
+| **AWS Cloud Technical Essentials** | Amazon Web Services |
+| **Ethical Hacking with Open Source Tools** | IBM |
+| **B.Sc. Cognitive Science**, minor in Computer Science | UNIMAS, 2025 · Mobile Application Development Award |
+
+</details>
 
 <br />
-<br />
 
----
-
-<sub>Built in Miri, Borneo. If something here is useful to you, <a href="mailto:valentineagam6@gmail.com">say hello</a>.</sub>
-
-</div>
+```console
+$ exit
+logout · thanks for reading. Say hello: valentineagam6@gmail.com
+```
