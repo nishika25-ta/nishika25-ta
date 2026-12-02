@@ -1,55 +1,20 @@
 <div align="center">
 
 <a href="https://www.valeport.space">
-  <img src="./assets/banner.svg" alt="Valentine Agam — Software Engineer" width="100%" />
+  <img src="./assets/hero.svg" alt="Valentine Agam — Software Engineer" width="100%" />
 </a>
 
 <br /><br />
 
-<a href="https://www.valeport.space"><img src="https://img.shields.io/badge/Portfolio-valeport.space-161b22?style=flat-square&labelColor=0d1117&color=2ea043" alt="Portfolio" /></a>
+<a href="https://www.valeport.space"><img src="https://img.shields.io/badge/PORTFOLIO-valeport.space-2ea043?style=flat-square&labelColor=0d1117" alt="Portfolio" /></a>
 &nbsp;
-<a href="https://www.linkedin.com/in/valentine-a-a278a7254"><img src="https://img.shields.io/badge/LinkedIn-valentine--a-161b22?style=flat-square&labelColor=0d1117&color=30363d" alt="LinkedIn" /></a>
+<a href="https://www.linkedin.com/in/valentine-a-a278a7254"><img src="https://img.shields.io/badge/LINKEDIN-valentine--a-161b22?style=flat-square&labelColor=0d1117" alt="LinkedIn" /></a>
 &nbsp;
-<a href="mailto:valentineagam6@gmail.com"><img src="https://img.shields.io/badge/Email-valentineagam6%40gmail.com-161b22?style=flat-square&labelColor=0d1117&color=30363d" alt="Email" /></a>
+<a href="mailto:valentineagam6@gmail.com"><img src="https://img.shields.io/badge/EMAIL-valentineagam6%40gmail.com-161b22?style=flat-square&labelColor=0d1117" alt="Email" /></a>
 &nbsp;
-<a href="https://www.valeport.space/Valentine_Resume_2026_Data.pdf"><img src="https://img.shields.io/badge/R%C3%A9sum%C3%A9-PDF_2026-161b22?style=flat-square&labelColor=0d1117&color=30363d" alt="Résumé" /></a>
+<a href="https://www.valeport.space/Valentine_Resume_2026_Data.pdf"><img src="https://img.shields.io/badge/R%C3%89SUM%C3%89-PDF_2026-161b22?style=flat-square&labelColor=0d1117" alt="Résumé" /></a>
 
 </div>
-
-<br />
-
-I build production software across hospital operations, native systems, and applied ML—focusing on work where latency, accuracy, and uptime can be measured after launch. Currently open to **Software Engineering** and **AI/ML** roles.
-
-<br />
-
-<table>
-<tr>
-<td width="33.3%" valign="top">
-
-**Hospital Miri**  
-<sup>OPERATIONS PLATFORMS</sup>
-
-Replacing paper workflows with production web systems for staff onboarding, patient wayfinding, and internal tracking.
-
-</td>
-<td width="33.3%" valign="top">
-
-**Scribear**  
-<sup>CO-FOUNDER · PRODUCT ENGINEERING</sup>
-
-Shipping client platforms end-to-end from schema design to deployment, including Pelita Clinic, Miri City Medical Centre, and Amazing Penan Store.
-
-</td>
-<td width="33.3%" valign="top">
-
-**Systems & Applied AI**  
-<sup>PERFORMANCE · EXPLAINABILITY</sup>
-
-Writing low-latency native pipelines, explainable ML diagnostics, and lean developer tooling built for real-world constraints.
-
-</td>
-</tr>
-</table>
 
 <br />
 
@@ -58,97 +23,57 @@ Writing low-latency native pipelines, explainable ML diagnostics, and lean devel
 <table>
 <tr>
 <td width="50%" valign="top">
-
-### [CoNET](https://github.com/nishika25-ta/CoNET)
-<sup>SYSTEMS &nbsp;·&nbsp; WINDOWS &amp; ANDROID</sup>
-
-Turns an Android tablet into a low-latency second Windows monitor over USB or Wi-Fi, with bidirectional pen and touch input.
-
-**`141 fps`** at 2880×1800 &nbsp;·&nbsp; **`6.4 ms`** capture-to-wire &nbsp;·&nbsp; 2 h soak-tested
-
-<code>Rust</code> &nbsp; <code>Kotlin</code> &nbsp; <code>Media Foundation</code>
-
+  <a href="https://github.com/nishika25-ta/CoNET">
+    <img src="./assets/card-conet.svg" alt="CoNET — Android tablet as a 141 fps second Windows monitor" width="100%" />
+  </a>
 </td>
 <td width="50%" valign="top">
-
-### [XAI-PE Analyzer](https://github.com/nishika25-ta/XAI)
-<sup>SECURITY &nbsp;·&nbsp; EXPLAINABLE ML</sup>
-
-Detects malware in Windows PE executables and surfaces per-prediction feature attributions so analysts can audit every verdict.
-
-**`412`** features explained with SHAP &nbsp;·&nbsp; EMBER-ready pipeline
-
-<code>Python</code> &nbsp; <code>XGBoost</code> &nbsp; <code>SHAP</code> &nbsp; <code>Flask</code>
-
+  <a href="https://github.com/nishika25-ta/XAI">
+    <img src="./assets/card-xai.svg" alt="XAI-PE Analyzer — Explainable malware detection with 412 SHAP features" width="100%" />
+  </a>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-
-### [One-in-All](https://github.com/nishika25-ta/all_in_one)
-<sup>DEVELOPER TOOLS &nbsp;·&nbsp; MULTI-AGENT</sup>
-
-Desktop workspace running Claude Code, Codex, and Hermes side by side—each isolated with its own chat, folder, terminal, and image input.
-
-**`3`** coding agents in one window &nbsp;·&nbsp; bring-your-own accounts
-
-<code>Electron</code> &nbsp; <code>Node.js</code> &nbsp; <code>xterm.js</code>
-
+  <a href="https://github.com/nishika25-ta/all_in_one">
+    <img src="./assets/card-oneinall.svg" alt="One-in-All — Multi-agent desktop workspace" width="100%" />
+  </a>
 </td>
 <td width="50%" valign="top">
-
-### [The Dunderlala](https://github.com/nishika25-ta/DunderLala)
-<sup>DEVELOPER TOOLS &nbsp;·&nbsp; 3D &amp; AI</sup>
-
-Interactive 3D office environment where a coordinated team of Claude Code agents collaborates on a codebase in real time.
-
-**`69k → 27k`** tokens per short message in lean mode
-
-<code>Node.js</code> &nbsp; <code>Three.js</code> &nbsp; <code>Claude Code</code>
-
+  <a href="https://github.com/nishika25-ta/DunderLala">
+    <img src="./assets/card-dunderlala.svg" alt="The Dunderlala — 3D Claude Code agent office" width="100%" />
+  </a>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-
-### [Darklace](https://github.com/nishika25-ta/Darklace-AI)
-<sup>APPLIED AI &nbsp;·&nbsp; REAL-TIME AUDIO</sup>
-
-Always-on-top meeting assistant that transcribes incoming questions and streams concise two-sentence answers over any window.
-
-**Streamed** inference via Llama 3.3 70B on Groq
-
-<code>Python</code> &nbsp; <code>Electron</code> &nbsp; <code>WebSockets</code>
-
+  <a href="https://github.com/nishika25-ta/Darklace-AI">
+    <img src="./assets/card-darklace.svg" alt="Darklace — Real-time meeting assistant on Groq" width="100%" />
+  </a>
 </td>
 <td width="50%" valign="top">
-
-### [Oil Palm Detection](https://www.valeport.space)
-<sup>COMPUTER VISION &nbsp;·&nbsp; GIS</sup>
-
-Automated aerial imagery pipeline for oil-palm estates that detects tree anomalies and compiles field-ready spatial reports.
-
-**`92%`** detection accuracy &nbsp;·&nbsp; Sarawak Oil Palms
-
-<code>YOLO</code> &nbsp; <code>TensorFlow</code> &nbsp; <code>OpenCV</code> &nbsp; <code>QGIS</code>
-
+  <a href="https://www.valeport.space">
+    <img src="./assets/card-oilpalm.svg" alt="Oil Palm Detection — Aerial CV and GIS pipeline" width="100%" />
+  </a>
 </td>
 </tr>
 </table>
+
+<sub>Client platforms shipped through Scribear include <b>Pelita Clinic</b>, <b>Miri City Medical Centre</b>, and <b>Amazing Penan Store</b>.</sub>
 
 <br />
 
 ## Experience
 
-| Period | Role & Organization | Scope |
+| Period | Role &amp; Organization | Impact |
 | :--- | :--- | :--- |
-| `2026` | **Digital Systems** · Hospital Miri | Replaced paper staff onboarding with Next.js + PostgreSQL on Kubernetes; built wayfinding and tracking tools. |
-| `2025 – Now` | **Co-Founder** · Scribear | Architected and shipped client platforms end-to-end from database schema to production deployment. |
-| `2026` | **Backend Engineer** · Zenara Jaya | Built AI applicant tracking with automated resume parsing and OCR pipelines. |
-| `2024` | **GIS & CV Intern** · Sarawak Oil Palms | Delivered aerial anomaly detection reaching `92%` accuracy with YOLO, OpenCV, and QGIS. |
+| `2026` | **Digital Systems** · Hospital Miri | Replaced paper staff onboarding with Next.js + PostgreSQL on Kubernetes; shipped patient wayfinding and operational tracking. |
+| `2025 – Now` | **Co-Founder** · Scribear | Architected and delivered full-stack client platforms from database design to production deployment. |
+| `2026` | **Backend Engineer** · Zenara Jaya | Engineered AI applicant tracking with automated resume parsing and OCR pipelines. |
+| `2024` | **GIS &amp; CV Intern** · Sarawak Oil Palms | Built aerial anomaly detection achieving `92%` accuracy with YOLO, OpenCV, and QGIS. |
 
 <details>
-<summary>Career graph (<code>git log --graph</code>)</summary>
+<summary>Interactive career graph (<code>git log --graph</code>)</summary>
 <br />
 
 ```mermaid
@@ -181,15 +106,11 @@ gitGraph
 
 <br />
 
-## Stack & Shipped
+## Stack &amp; Changelog
 
-| Layer | Tools |
-| :--- | :--- |
-| **Languages** | `Python` · `TypeScript` · `JavaScript` · `Rust` · `Kotlin` · `SQL` |
-| **Backend & Data** | `FastAPI` · `Flask` · `Node.js` · `PostgreSQL` · `Supabase` · `WebSockets` |
-| **Frontend & Desktop** | `Next.js` · `React` · `Tailwind CSS` · `Three.js` · `Electron` · `Flutter` |
-| **AI / ML & Vision** | `TensorFlow` · `YOLO` · `OpenCV` · `XGBoost` · `LightGBM` · `SHAP` |
-| **Infrastructure** | `Docker` · `Kubernetes` · `DigitalOcean` · `Vercel` · `Linux` · `CI/CD` |
+<img src="./assets/architecture-strip.svg" alt="Engineering Stack Architecture" width="100%" />
+
+<br />
 
 ```diff
 @@ shipped in 2026 @@
@@ -202,13 +123,13 @@ gitGraph
 ```
 
 <details>
-<summary>Certifications & Education</summary>
+<summary>Certifications &amp; Education</summary>
 <br />
 
 | Credential | Issuer |
 | :--- | :--- |
 | **CompTIA Security+** | CompTIA · 2026 |
-| **Machine Learning Specialization** | Stanford Online & DeepLearning.AI |
+| **Machine Learning Specialization** | Stanford Online &amp; DeepLearning.AI |
 | **AWS Cloud Technical Essentials** | Amazon Web Services |
 | **Ethical Hacking with Open Source Tools** | IBM |
 | **B.Sc. Cognitive Science** (Minor in Computer Science) | UNIMAS · 2025 · Mobile Application Development Award |
@@ -217,8 +138,6 @@ gitGraph
 
 <br />
 
-<div align="center">
-
-<sub>Miri, Borneo &nbsp;·&nbsp; <a href="mailto:valentineagam6@gmail.com">valentineagam6@gmail.com</a></sub>
-
-</div>
+<a href="mailto:valentineagam6@gmail.com">
+  <img src="./assets/footer.svg" alt="Measure it · Ship it · Keep it running — valentineagam6@gmail.com" width="100%" />
+</a>

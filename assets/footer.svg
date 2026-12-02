@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 76" width="1200" height="76" role="img" aria-label="Contact Valentine Agam">
+  <defs>
+    <linearGradient id="fLine" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#39d353" stop-opacity="0.8" />
+      <stop offset="50%" stop-color="#58a6ff" stop-opacity="0.5" />
+      <stop offset="100%" stop-color="#21262d" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="76" rx="12" fill="#0d1117" stroke="#21262d" stroke-width="1.2" />
+  <rect x="24" y="0" width="280" height="2" rx="1" fill="url(#fLine)" />
+  <text x="32" y="43" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12.5" font-weight="600" letter-spacing="1" fill="#8b949e">
+    MEASURE IT <tspan fill="#39d353">·</tspan> SHIP IT <tspan fill="#39d353">·</tspan> KEEP IT RUNNING
+  </text>
+  <text x="1168" y="43" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12.5" fill="#c9d1d9">
+    valentineagam6@gmail.com <tspan fill="#39d353">↗</tspan>
+  </text>
+</svg>
