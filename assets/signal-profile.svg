@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="340" viewBox="0 0 1000 340" role="img" aria-labelledby="title description">
+  <title id="title">Valentine Agam</title>
+  <desc id="description">An animated circuit diagram with data flowing between three nodes.</desc>
+  <style>
+    .signal {
+      fill: none;
+      stroke-dasharray: 7 93;
+      stroke-dashoffset: 9;
+      stroke-linecap: round;
+      animation: transmit 5.4s linear infinite;
+    }
+    .signal-return {
+      stroke-dashoffset: -55;
+      animation-delay: -3.5s;
+      animation-direction: reverse;
+      animation-duration: 7s;
+    }
+    .signal-branch {
+      stroke-dashoffset: -17;
+      animation-delay: -1.4s;
+      animation-duration: 6.1s;
+    }
+    .receiver {
+      opacity: .65;
+      animation: receive 2.8s ease-in-out infinite;
+    }
+    @keyframes transmit {
+      from { stroke-dashoffset: 9; }
+      to { stroke-dashoffset: -91; }
+    }
+    @keyframes receive {
+      0%, 100% { opacity: .45; }
+      50% { opacity: 1; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .signal, .receiver { animation: none; }
+    }
+  </style>
+  <defs>
+    <linearGradient id="panel" x1="0" y1="1" x2="1" y2="0">
+      <stop stop-color="#151423"/>
+      <stop offset="1" stop-color="#29264a"/>
+    </linearGradient>
+    <radialGradient id="halo">
+      <stop stop-color="#a69eff" stop-opacity=".27"/>
+      <stop offset="1" stop-color="#a69eff" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="dots" width="20" height="20" patternUnits="userSpaceOnUse">
+      <circle cx="1" cy="1" r="1" fill="#d7d1ff" opacity=".22"/>
+    </pattern>
+    <clipPath id="diagram-clip">
+      <rect x="538" y="18" width="442" height="304" rx="14"/>
+    </clipPath>
+    <path id="outbound" pathLength="100"
+          d="M586 103h128q15 0 15 15v37q0 15 15 15h162"/>
+    <path id="return" pathLength="100"
+          d="M906 170h-64q-15 0-15 15v63q0 15-15 15H649"/>
+    <path id="branch" pathLength="100"
+          d="M649 263v-24q0-15 15-15h68q15 0 15-15v-24q0-15 15-15h144"/>
+  </defs>
+
+  <rect x=".5" y=".5" width="999" height="339" rx="20" fill="url(#panel)" stroke="#565176"/>
+  <path d="M537 20v300" stroke="#d7d1ff" opacity=".17"/>
+  <g clip-path="url(#diagram-clip)">
+    <rect x="538" y="18" width="442" height="304" fill="url(#dots)"/>
+    <ellipse cx="896" cy="172" rx="176" ry="143" fill="url(#halo)"/>
+    <g fill="none" stroke="#bcb3ef" opacity=".48">
+      <use href="#outbound"/>
+      <use href="#return"/>
+      <use href="#branch"/>
+      <path d="M586 103V66h74m246 104v-55h48M649 263H579v-31" stroke-dasharray="2 5"/>
+      <circle cx="906" cy="170" r="32" stroke-dasharray="2 5"/>
+      <circle cx="906" cy="170" r="23"/>
+      <circle cx="586" cy="103" r="16"/>
+      <circle cx="649" cy="263" r="16"/>
+    </g>
+    <g fill="#bcb3ef">
+      <circle cx="660" cy="66" r="2"/>
+      <circle cx="954" cy="115" r="2"/>
+      <circle cx="579" cy="232" r="2"/>
+    </g>
+    <use href="#outbound" class="signal" stroke="#d5c7ff" stroke-width="3"/>
+    <use href="#return" class="signal signal-return" stroke="#ffad81" stroke-width="3"/>
+    <use href="#branch" class="signal signal-branch" stroke="#d5c7ff" stroke-width="2"/>
+    <circle cx="586" cy="103" r="6" fill="#d5c7ff"/>
+    <circle cx="649" cy="263" r="6" fill="#ffad81"/>
+    <circle cx="906" cy="170" r="11" fill="#d5c7ff" class="receiver"/>
+    <circle cx="906" cy="170" r="4" fill="#fff4e9"/>
+  </g>
+
+  <rect x="48" y="48" width="30" height="3" rx="1.5" fill="#ffad81"/>
+  <text x="90" y="57" fill="#d5c7ff" font-family="ui-monospace, Consolas, monospace" font-size="18" letter-spacing="1">Software engineer</text>
+  <g font-family="Arial, Helvetica, sans-serif" font-weight="700" letter-spacing="-4">
+    <text x="42" y="155" fill="#fff4e9" font-size="100">Valentine</text>
+    <text x="42" y="245" fill="#ffad81" font-size="108">Agam</text>
+  </g>
+  <path d="M48 271h441" stroke="#d7d1ff" opacity=".24"/>
+  <text x="49" y="302" fill="#d5c7ff" font-family="ui-monospace, Consolas, monospace" font-size="19">Miri, Malaysia</text>
+</svg>
