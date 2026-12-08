@@ -1,125 +1,34 @@
-<div align="center">
+# Valentine Agam
 
-<a href="https://www.valeport.space">
-  <img src="./assets/hero.svg" alt="Valentine Agam — Software Engineer" width="100%" />
-</a>
+**Software Engineer · Full-Stack Development & Applied AI**  
+Miri, Malaysia
 
-<br /><br />
+I build full-stack applications and applied AI tools. At Hospital Miri, my work includes staff onboarding, patient wayfinding, and operational tracking. I also co-founded Scribear, where I take client projects from database design through production deployment.
 
-<a href="https://www.valeport.space"><img src="https://img.shields.io/badge/PORTFOLIO-valeport.space-2ea043?style=flat-square&labelColor=0d1117" alt="Portfolio" /></a>
-&nbsp;
-<a href="https://www.linkedin.com/in/valentine-a-a278a7254"><img src="https://img.shields.io/badge/LINKEDIN-valentine--a-161b22?style=flat-square&labelColor=0d1117" alt="LinkedIn" /></a>
-&nbsp;
-<a href="mailto:valentineagam6@gmail.com"><img src="https://img.shields.io/badge/EMAIL-valentineagam6%40gmail.com-161b22?style=flat-square&labelColor=0d1117" alt="Email" /></a>
-&nbsp;
-<a href="https://www.valeport.space/Valentine_Resume_2026_Data.pdf"><img src="https://img.shields.io/badge/R%C3%89SUM%C3%89-PDF_2026-161b22?style=flat-square&labelColor=0d1117" alt="Résumé" /></a>
+[Portfolio](https://www.valeport.space) · [Résumé](https://www.valeport.space/Valentine_Resume_2026_Data.pdf) · [LinkedIn](https://www.linkedin.com/in/valentine-a-a278a7254) · [Email](mailto:valentineagam6@gmail.com)
 
-</div>
+## Selected Projects
 
-<br />
-
-## Selected Work
-
-<table>
-<tr>
-<td width="50%" valign="top">
-  <a href="https://github.com/nishika25-ta/CoNET">
-    <img src="./assets/card-conet.svg" alt="CoNET — Android tablet as a 141 fps second Windows monitor" width="100%" />
-  </a>
-</td>
-<td width="50%" valign="top">
-  <a href="https://github.com/nishika25-ta/XAI">
-    <img src="./assets/card-xai.svg" alt="XAI-PE Analyzer — Explainable malware detection with 412 SHAP features" width="100%" />
-  </a>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-  <a href="https://github.com/nishika25-ta/all_in_one">
-    <img src="./assets/card-oneinall.svg" alt="One-in-All — Multi-agent desktop workspace" width="100%" />
-  </a>
-</td>
-<td width="50%" valign="top">
-  <a href="https://github.com/nishika25-ta/DunderLala">
-    <img src="./assets/card-dunderlala.svg" alt="The Dunderlala — 3D Claude Code agent office" width="100%" />
-  </a>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-  <a href="https://github.com/nishika25-ta/Darklace-AI">
-    <img src="./assets/card-darklace.svg" alt="Darklace — Real-time meeting assistant on Groq" width="100%" />
-  </a>
-</td>
-<td width="50%" valign="top">
-  <a href="https://www.valeport.space">
-    <img src="./assets/card-oilpalm.svg" alt="Oil Palm Detection — Aerial CV and GIS pipeline" width="100%" />
-  </a>
-</td>
-</tr>
-</table>
-
-<sub>Client platforms shipped through Scribear include <b>Pelita Clinic</b>, <b>Miri City Medical Centre</b>, and <b>Amazing Penan Store</b>.</sub>
-
-<br />
+- **[CoNET](https://github.com/nishika25-ta/CoNET)** — Turns an Android tablet into a second Windows display over USB or Wi-Fi, with pen and touch support.
+- **[XAI-PE Analyzer](https://github.com/nishika25-ta/XAI)** — Detects malware in Windows executables and uses SHAP to show which features drove each verdict.
+- **[One-in-All](https://github.com/nishika25-ta/all_in_one)** — A desktop workspace for running Claude Code, Codex, and Hermes side by side, each with its own chat and terminal.
+- **[The Dunderlala](https://github.com/nishika25-ta/DunderLala)** — A pixel-art dashboard that visualizes the work of a team of Claude Code agents.
+- **[Darklace AI](https://github.com/nishika25-ta/Darklace-AI)** — A desktop meeting assistant that listens for questions and streams short AI responses.
 
 ## Experience
 
-| Period | Role &amp; Organization | Impact |
-| :--- | :--- | :--- |
-| `2026` | **Digital Systems** · Hospital Miri | Replaced paper staff onboarding with Next.js + PostgreSQL on Kubernetes; shipped patient wayfinding and operational tracking. |
-| `2025 – Now` | **Co-Founder** · Scribear | Architected and delivered full-stack client platforms from database design to production deployment. |
-| `2026` | **Backend Engineer** · Zenara Jaya | Engineered AI applicant tracking with automated resume parsing and OCR pipelines. |
-| `2024` | **GIS &amp; CV Intern** · Sarawak Oil Palms | Built aerial anomaly detection achieving `92%` accuracy with YOLO, OpenCV, and QGIS. |
+- **Hospital Miri · Digital Systems** — Replaced paper-based staff onboarding with a Next.js and PostgreSQL application deployed on Kubernetes. Delivered patient wayfinding and operational tracking tools.
+- **Scribear · Co-Founder** — Built and deployed client platforms for Pelita Clinic, Miri City Medical Centre, and Amazing Penan Store.
+- **Zenara Jaya · Backend Engineer** — Built applicant tracking workflows with automated résumé parsing and OCR.
+- **Sarawak Oil Palms · GIS & Computer Vision Intern** — Built an aerial oil palm anomaly detection pipeline with YOLO, OpenCV, and QGIS that achieved 92% accuracy.
 
-<details>
-<summary>Interactive career graph (<code>git log --graph</code>)</summary>
-<br />
+## Technical Skills
 
-```mermaid
-%%{init: {'gitGraph': {'mainBranchName': 'valentine'}}}%%
-gitGraph
-  commit id: "UNIMAS"
-  branch sarawak-oil-palms
-  commit id: "aerial detection, 92%"
-  checkout valentine
-  merge sarawak-oil-palms id: "GIS intern" tag: "2024"
-  commit id: "B.Sc. graduate" tag: "2025"
-  branch zenara-jaya
-  commit id: "AI applicant tracking"
-  commit id: "resume parser + OCR"
-  checkout valentine
-  merge zenara-jaya id: "backend engineer" tag: "2026"
-  branch scribear
-  commit id: "co-founded Scribear"
-  checkout valentine
-  branch hospital-miri
-  commit id: "staff onboarding"
-  commit id: "wayfinding + tracking"
-  checkout scribear
-  commit id: "client platforms"
-  checkout valentine
-  commit id: "open to SWE & AI/ML" type: HIGHLIGHT
-```
+- **Full-stack:** TypeScript, React, Next.js, Python, FastAPI, PostgreSQL
+- **Applied AI and geospatial:** XGBoost, SHAP, YOLO, OpenCV, QGIS
+- **Desktop and infrastructure:** Rust, Kotlin, Electron, Docker, Kubernetes
 
-</details>
+## Education & Credentials
 
-<br />
-
-## Stack &amp; Release Log
-
-<img src="./assets/architecture-strip.svg" alt="Engineering Stack Architecture" width="100%" />
-
-<img src="./assets/changelog.svg" alt="2026 Release Log — 4 Shipped, 1 Retired" width="100%" />
-
-<br />
-
-## Education &amp; Credentials
-
-<img src="./assets/credentials.svg" alt="Education and Certifications" width="100%" />
-
-<br />
-
-<a href="mailto:valentineagam6@gmail.com">
-  <img src="./assets/footer.svg" alt="Let's build something that lasts — valentineagam6@gmail.com" width="100%" />
-</a>
+- **Universiti Malaysia Sarawak (UNIMAS)** — B.Sc. in Cognitive Science, minor in Computer Science (2025). Mobile Application Development Award.
+- **CompTIA Security+** (2026)
