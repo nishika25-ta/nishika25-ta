@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="173" viewBox="0 0 1000 173" role="img" aria-labelledby="title">
+  <title id="title">One-in-All</title>
+  <rect x=".5" y=".5" width="999" height="172" rx="13" fill="#f0e5d8" stroke="#95735a" stroke-opacity=".54"/>
+  <rect x="521" y="12" width="467" height="149" rx="8" fill="#fffaf2" opacity=".57"/>
+  <text x="39" y="107" font-family="Georgia, 'Times New Roman', serif" font-size="64" letter-spacing="-2" fill="#493222">One-in-All</text>
+  <g fill="none" stroke="#95735a" stroke-width="1.25" stroke-linejoin="round">
+    <g transform="translate(578 34)">
+  <rect x="0" y="5" width="337" height="101" rx="10" fill="#fffaf2" stroke-width="2"/>
+  <path d="M0 25h337m-225 0v81m112-81v81" stroke-opacity=".65"/>
+  <circle cx="14" cy="15" r="2" fill="#95735a"/><circle cx="22" cy="15" r="2" fill="#95735a"/><circle cx="30" cy="15" r="2" fill="#95735a"/>
+  <path d="M24 47h54m-54 13h71m-71 13h42m66-26h61m-61 13h39m-39 13h53m59-26h67m-67 13h45m-45 13h60" stroke-width="2" stroke-linecap="round" stroke-opacity=".7"/>
+  <rect x="24" y="87" width="27" height="7" rx="2" fill="#d8ba9f" stroke="none"/>
+  <rect x="132" y="87" width="27" height="7" rx="2" fill="#d8ba9f" stroke="none"/>
+  <rect x="244" y="87" width="27" height="7" rx="2" fill="#d8ba9f" stroke="none"/>
+</g>
+  </g>
+  <path d="M947 38h17v17m0-17-18 18" fill="none" stroke="#493222" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
