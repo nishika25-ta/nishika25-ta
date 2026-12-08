@@ -1,37 +1,51 @@
-<img src="./assets/profile-cover.svg" width="1080" alt="Valentine Agam, software engineer in Miri, Malaysia">
+<img src="./assets/signal-profile.svg" width="1000" alt="Valentine Agam, software engineer in Miri, Malaysia">
 
-I’m a software engineer in Miri, Malaysia. I build desktop tools, full-stack products, and applied AI systems.
+<p>I build desktop software, full-stack products, and applied AI tools. My work spans hospital operations at Hospital Miri and client platforms at Scribear.</p>
 
-[Portfolio](https://www.valeport.space) &nbsp;·&nbsp; [Résumé](https://www.valeport.space/Valentine_Resume_2026_Data.pdf) &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/in/valentine-a-a278a7254) &nbsp;·&nbsp; [Email](mailto:valentineagam6@gmail.com)
+<p>
+  <a href="https://www.valeport.space"><strong>Portfolio</strong></a> &ensp;·&ensp;
+  <a href="https://www.valeport.space/Valentine_Resume_2026_Data.pdf">Résumé</a> &ensp;·&ensp;
+  <a href="https://www.linkedin.com/in/valentine-a-a278a7254">LinkedIn</a> &ensp;·&ensp;
+  <a href="mailto:valentineagam6@gmail.com">Email</a>
+</p>
 
-## Selected work
+<h2>Selected work</h2>
 
-[![CoNET](./assets/work-conet.svg)](https://github.com/nishika25-ta/CoNET)
+<h3><a href="https://github.com/nishika25-ta/CoNET">CoNET</a></h3>
+<p>Turn an Android tablet into a second Windows monitor over USB or Wi-Fi, with pen and touch support. On the project's test setup, it reached about <strong>141 fps at 2880 × 1800</strong> over USB.</p>
+<p><code>Rust</code> <code>Kotlin</code></p>
 
-Turn an Android tablet into a second Windows display over USB or Wi-Fi, with pen and touch support. `Rust` `Kotlin`
+<dl>
+  <dt><a href="https://github.com/nishika25-ta/XAI"><strong>XAI-PE Analyzer</strong></a></dt>
+  <dd>Detects malware in Windows executables and uses SHAP to explain which file features drove each verdict.</dd>
+  <dt><a href="https://github.com/nishika25-ta/all_in_one"><strong>One-in-All</strong></a></dt>
+  <dd>Runs Claude Code, Codex, and Hermes side by side, with a separate chat and terminal for each.</dd>
+</dl>
 
-[![XAI-PE Analyzer](./assets/work-xai-pe.svg)](https://github.com/nishika25-ta/XAI)
+<p>Also on GitHub: <a href="https://github.com/nishika25-ta/DunderLala">The Dunderlala</a>, a pixel-art agent dashboard, and <a href="https://github.com/nishika25-ta/Darklace-AI">Darklace AI</a>, a desktop meeting assistant.</p>
 
-See which features of a Windows executable contributed to a malware verdict. `Python` `XGBoost` `SHAP`
+<h2>Experience</h2>
 
-[![One-in-All](./assets/work-one-in-all.svg)](https://github.com/nishika25-ta/all_in_one)
+<p><strong>Hospital Miri</strong> · Digital Systems<br>
+Digitized staff onboarding with Next.js and PostgreSQL on Kubernetes. Delivered patient wayfinding and operational tracking tools.</p>
 
-Run Claude Code, Codex, and Hermes side by side, with a chat and terminal for each.
+<p><strong>Scribear</strong> · Co-Founder<br>
+Built and deployed platforms for Pelita Clinic, Miri City Medical Centre, and Amazing Penan Store.</p>
 
-**More projects** &nbsp; [The Dunderlala](https://github.com/nishika25-ta/DunderLala), a pixel-art agent dashboard · [Darklace AI](https://github.com/nishika25-ta/Darklace-AI), a live meeting assistant
+<details>
+  <summary>Earlier roles and credentials</summary>
+  <ul>
+    <li><strong>Zenara Jaya</strong> · Built applicant tracking workflows with automated résumé parsing and OCR.</li>
+    <li><strong>Sarawak Oil Palms</strong> · Built an aerial oil palm anomaly detection pipeline with YOLO, OpenCV, and QGIS. It achieved 92% accuracy.</li>
+    <li><strong>UNIMAS</strong> · B.Sc. in Cognitive Science, minor in Computer Science (2025). Mobile Application Development Award.</li>
+    <li><strong>CompTIA Security+</strong> (2026)</li>
+  </ul>
+</details>
 
-## Experience
+<h2>Tools</h2>
 
-- **Hospital Miri · Digital Systems** — Digitized staff onboarding with Next.js and PostgreSQL on Kubernetes. Delivered patient wayfinding and operational tracking tools.
-- **Scribear · Co-Founder** — Built and deployed platforms for Pelita Clinic, Miri City Medical Centre, and Amazing Penan Store.
-- **Zenara Jaya · Backend Engineer** — Built applicant tracking workflows with automated résumé parsing and OCR.
-- **Sarawak Oil Palms · GIS & Computer Vision Intern** — Built an aerial oil palm anomaly detection pipeline with YOLO, OpenCV, and QGIS that achieved 92% accuracy.
-
-## Tools & credentials
-
-**Full-stack** &nbsp; TypeScript, React, Next.js, Python, FastAPI, PostgreSQL  
-**Applied AI & GIS** &nbsp; XGBoost, SHAP, YOLO, OpenCV, QGIS  
-**Desktop & infrastructure** &nbsp; Rust, Kotlin, Electron, Docker, Kubernetes
-
-B.Sc. in Cognitive Science, minor in Computer Science · UNIMAS, 2025  
-Mobile Application Development Award · CompTIA Security+ (2026)
+<ul>
+  <li><strong>Full-stack</strong> · TypeScript, React, Next.js, Python, FastAPI, PostgreSQL</li>
+  <li><strong>Desktop and infrastructure</strong> · Rust, Kotlin, Electron, Docker, Kubernetes</li>
+  <li><strong>Applied AI and GIS</strong> · XGBoost, SHAP, YOLO, OpenCV, QGIS</li>
+</ul>
