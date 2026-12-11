@@ -1,0 +1,183 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <meta name="description" content="Selected software projects and experience from Valentine Agam, a software engineer in Miri, Malaysia.">
+  <title>Valentine Agam | Software Engineer</title>
+  <style>
+    :root {
+      font-family: "Segoe UI", system-ui, sans-serif;
+      color: #172437;
+      background: #f2f5f9;
+      --muted: #4b5a70;
+      --link: #2155a4;
+      --rule: #c9d4e3;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; }
+    body { margin: 0; line-height: 1.6; }
+    a { color: var(--link); text-underline-offset: .2em; }
+    a:hover { text-decoration-thickness: .14em; }
+    a:focus-visible, button:focus-visible, summary:focus-visible {
+      outline: 2px solid currentColor;
+      outline-offset: .25rem;
+    }
+
+    h1, h2, h3, p, dl, dd { margin: 0; }
+    h1, h2, h3 { line-height: 1.12; }
+    h1 { font-size: clamp(2.4rem, 7.5vw, 5.5rem); font-weight: 650; letter-spacing: -.055em; }
+    h2 { font-size: 1.5rem; letter-spacing: -.025em; }
+    h3 { font-size: 1.125rem; letter-spacing: -.015em; }
+    .wrap { width: min(100% - 2.5rem, 66rem); margin-inline: auto; }
+
+    header { background: #14243c; color: #f5f8ff; }
+    header a { color: #d7e7ff; }
+    .top, .links { display: flex; flex-wrap: wrap; align-items: baseline; gap: .5rem 1.25rem; }
+    .top { justify-content: space-between; padding-block: 1rem; border-bottom: 1px solid #536580; }
+    .top > a { font-weight: 650; }
+    .intro { display: grid; gap: .95rem; padding-block: clamp(2.5rem, 6vw, 4.25rem); }
+    .role { color: #d7e7ff; font-weight: 600; }
+    .intro p { max-width: 61ch; }
+    .intro .links { margin-top: .25rem; }
+
+    main { display: grid; grid-template-columns: minmax(0, 1fr) minmax(13rem, 17rem); gap: 2.75rem; padding-block: 2.5rem 3rem; }
+    section, aside { min-width: 0; }
+    .work h2 { margin-bottom: 1rem; }
+    .project { padding-block: 1.15rem; border-top: 1px solid var(--rule); }
+    .project p, .position p { margin-top: .5rem; }
+    .project .stack, .position .role-name, .measurement, aside dd { color: var(--muted); }
+    .stack, .measurement { font-size: .9rem; }
+    .project .measurement { margin-top: .7rem; padding: .55rem .8rem; background: #e1ebfa; border-left: .2rem solid #4068a1; }
+    .measurement strong { color: #172437; }
+    .more { padding-top: 1rem; border-top: 1px solid var(--rule); }
+    .experience { margin-top: 2.25rem; }
+    .position { margin-top: 1rem; padding-block: 1rem 0; border-top: 1px solid var(--rule); }
+    aside { align-self: start; padding: 1.3rem; background: #fff; border: 1px solid var(--rule); border-radius: .5rem; }
+    aside h2 { font-size: 1.15rem; }
+    aside dt { margin-top: .85rem; font-weight: 650; }
+    aside dd { font-size: .94rem; }
+    details { margin-top: 1.25rem; }
+    summary { width: fit-content; cursor: pointer; font-weight: 600; }
+    details ul { margin-bottom: 0; padding-left: 1.3rem; }
+    details li + li { margin-top: .45rem; }
+    footer { padding-block: 1.2rem 1.75rem; border-top: 1px solid var(--rule); }
+    footer button { padding: .28rem .65rem; border: 1px solid currentColor; border-radius: .25rem; background: transparent; color: var(--link); font: inherit; cursor: pointer; }
+    footer button:hover { background: #e1ebfa; }
+    [role="status"] { color: var(--muted); font-size: .9rem; }
+
+    @media (max-width: 45rem) {
+      main { grid-template-columns: 1fr; gap: 1.75rem; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <div class="top">
+        <a href="https://github.com/nishika25-ta">@nishika25-ta</a>
+        <nav class="links" aria-label="On this page">
+          <a href="#work">Work</a>
+          <a href="#experience">Experience</a>
+          <a href="#toolkit">Toolkit</a>
+        </nav>
+      </div>
+      <div class="intro">
+        <h1>Valentine Agam</h1>
+        <p class="role">Software engineer in Miri, Malaysia</p>
+        <p>I build desktop software, full-stack applications and applied AI tools. I work on digital systems at Hospital Miri and co-founded Scribear, where I build software for clinics and local businesses.</p>
+        <nav class="links" aria-label="Professional links">
+          <a href="https://www.valeport.space">Portfolio</a>
+          <a href="https://www.valeport.space/Valentine_Resume_2026_Data.pdf">Résumé</a>
+          <a href="https://www.linkedin.com/in/valentine-a-a278a7254">LinkedIn</a>
+        </nav>
+      </div>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <div>
+      <section class="work" id="work">
+        <h2>Selected work</h2>
+        <article class="project">
+          <h3><a href="https://github.com/nishika25-ta/CoNET">CoNET</a></h3>
+          <p>Turns an Android tablet into a second Windows display over USB or Wi-Fi, with pen and touch input. Sessions are PIN-paired and encrypted.</p>
+          <p class="measurement"><strong>About 141 fps at 2880 × 1800</strong> and <strong>6.4 ms from capture to wire</strong> in a wired test on a hybrid Intel and NVIDIA laptop with a Xiaomi Pad 6.</p>
+          <p class="stack">Rust, Kotlin</p>
+        </article>
+        <article class="project">
+          <h3><a href="https://github.com/nishika25-ta/XAI">XAI-PE Analyzer</a></h3>
+          <p>Classifies Windows executables as benign or malicious from 412 features. SHAP shows which features pushed the XGBoost model toward its verdict.</p>
+          <p class="stack">Python, XGBoost, SHAP, JavaScript</p>
+        </article>
+        <article class="project">
+          <h3><a href="https://github.com/nishika25-ta/all_in_one">One-in-All</a></h3>
+          <p>Runs Claude Code, Codex and Hermes side by side in a Windows app. Each has its own chat, PowerShell terminal, working folder and model.</p>
+          <p class="stack">JavaScript, Electron, xterm.js, node-pty</p>
+        </article>
+        <p class="more">Also on GitHub are <a href="https://github.com/nishika25-ta/DunderLala">The Dunderlala</a>, a pixel-art agent dashboard, and <a href="https://github.com/nishika25-ta/Darklace-AI">Darklace AI</a>, a desktop meeting assistant.</p>
+      </section>
+
+      <section class="experience" id="experience">
+        <h2>Experience</h2>
+        <article class="position">
+          <h3>Hospital Miri</h3>
+          <p class="role-name">Digital Systems</p>
+          <p>Digitized staff onboarding with Next.js and PostgreSQL on Kubernetes. Built patient wayfinding and operational tracking tools.</p>
+        </article>
+        <article class="position">
+          <h3>Scribear</h3>
+          <p class="role-name">Co-founder</p>
+          <p>Built and deployed platforms for Pelita Clinic, Miri City Medical Centre and Amazing Penan Store.</p>
+        </article>
+        <details>
+          <summary>Earlier roles and credentials</summary>
+          <ul>
+            <li><strong>Zenara Jaya</strong> · Built applicant tracking workflows with automated résumé parsing and OCR.</li>
+            <li><strong>Sarawak Oil Palms</strong> · Built an aerial oil palm anomaly detection pipeline with YOLO, OpenCV and QGIS that reached 92% accuracy.</li>
+            <li><strong>UNIMAS</strong> · B.Sc. in Cognitive Science with a minor in Computer Science (2025). Mobile Application Development Award.</li>
+            <li><strong>CompTIA Security+</strong> (2026)</li>
+          </ul>
+        </details>
+      </section>
+    </div>
+
+    <aside id="toolkit" aria-labelledby="toolkit-heading">
+      <h2 id="toolkit-heading">Toolkit</h2>
+      <dl>
+        <dt>Web and backend</dt>
+        <dd>TypeScript, React, Next.js, Python, FastAPI, PostgreSQL</dd>
+        <dt>Desktop and infrastructure</dt>
+        <dd>Rust, Kotlin, Electron, Docker, Kubernetes, PowerShell</dd>
+        <dt>Applied AI and GIS</dt>
+        <dd>XGBoost, SHAP, YOLO, OpenCV, QGIS</dd>
+      </dl>
+    </aside>
+  </main>
+
+  <footer class="wrap links">
+    <a id="github-profile" href="https://github.com/nishika25-ta">GitHub profile</a>
+    <button id="copy-profile-link" type="button" hidden>Copy profile link</button>
+    <span id="copy-status" role="status"></span>
+  </footer>
+
+  <script>
+    const profile = document.querySelector("#github-profile");
+    const copyButton = document.querySelector("#copy-profile-link");
+    const status = document.querySelector("#copy-status");
+
+    if (navigator.clipboard) {
+      copyButton.hidden = false;
+      copyButton.addEventListener("click", async () => {
+        try {
+          await navigator.clipboard.writeText(profile.href);
+          status.textContent = "Profile link copied.";
+        } catch {
+          status.textContent = "Copy the address from the GitHub profile link.";
+        }
+      });
+    }
+  </script>
+</body>
+</html>
